@@ -1,0 +1,116 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "active": "false"
+      },
+      "apply": {
+        "model": "starforge:block/forge_t1_off"
+      }
+    },
+    {
+      "when": {
+        "active": "true"
+      },
+      "apply": {
+        "model": "starforge:block/forge_t1_on"
+      }
+    },
+    {
+      "when": {
+        "eff": "1"
+      },
+      "apply": {
+        "model": "starforge:block/led_eff_1"
+      }
+    },
+    {
+      "when": {
+        "eff": "2"
+      },
+      "apply": {
+        "model": "starforge:block/led_eff_2"
+      }
+    },
+    {
+      "when": {
+        "eff": "3"
+      },
+      "apply": {
+        "model": "starforge:block/led_eff_3"
+      }
+    },
+    {
+      "when": {
+        "cap": "1"
+      },
+      "apply": {
+        "model": "starforge:block/led_cap_1"
+      }
+    },
+    {
+      "when": {
+        "cap": "2"
+      },
+      "apply": {
+        "model": "starforge:block/led_cap_2"
+      }
+    },
+    {
+      "when": {
+        "cap": "3"
+      },
+      "apply": {
+        "model": "starforge:block/led_cap_3"
+      }
+    },
+    {
+      "when": {
+        "multi": "1"
+      },
+      "apply": {
+        "model": "starforge:block/led_multi_1"
+      }
+    },
+    {
+      "when": {
+        "multi": "2"
+      },
+      "apply": {
+        "model": "starforge:block/led_multi_2"
+      }
+    },
+    {
+      "when": {
+        "multi": "3"
+      },
+      "apply": {
+        "model": "starforge:block/led_multi_3"
+      }
+    },
+    {
+      "when": {
+        "speed": "1"
+      },
+      "apply": {
+        "model": "starforge:block/led_speed_1"
+      }
+    },
+    {
+      "when": {
+        "speed": "2"
+      },
+      "apply": {
+        "model": "starforge:block/led_speed_2"
+      }
+    },
+    {
+      "when": {
+        "speed": "3"
+      },
+      "apply": {
+        "model": "starforge:block/led_speed_3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "textures": {
+    "led": "starforge:block/led_multi"
+  },
+  "elements": [
+    {
+      "from": [
+        8.5,
+        13.6,
+        -0.3
+      ],
+      "to": [
+        9.3,
+        14.4,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        8.5,
+        13.6,
+        16
+      ],
+      "to": [
+        9.3,
+        14.4,
+        16.3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        -0.3,
+        13.6,
+        8.5
+      ],
+      "to": [
+        0,
+        14.4,
+        9.3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        16,
+        13.6,
+        8.5
+      ],
+      "to": [
+        16.3,
+        14.4,
+        9.3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        9.6,
+        13.6,
+        -0.3
+      ],
+      "to": [
+        10.4,
+        14.4,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        9.6,
+        13.6,
+        16
+      ],
+      "to": [
+        10.4,
+        14.4,
+        16.3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        -0.3,
+        13.6,
+        9.6
+      ],
+      "to": [
+        0,
+        14.4,
+        10.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        16,
+        13.6,
+        9.6
+      ],
+      "to": [
+        16.3,
+        14.4,
+        10.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#led"
+        },
+        "south": {
+          "texture": "#led"
+        },
+        "east": {
+          "texture": "#led"
+        },
+        "west": {
+          "texture": "#led"
+        },
+        "up": {
+          "texture": "#led"
+        },
+        "down": {
+          "texture": "#led"
+        }
+      },
+      "shade": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["EDE", "DND", "EDE"],
+  "key": {
+    "E": { "item": "minecraft:emerald" },
+    "D": { "item": "minecraft:diamond" },
+    "N": { "item": "minecraft:nether_star" }
+  },
+  "result": { "id": "starforge:multi_upgrade", "count": 1 }
+}

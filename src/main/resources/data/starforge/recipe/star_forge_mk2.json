@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BNB",
+    "NFN",
+    "BNB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:netherite_block"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "starforge:star_forge"
+    }
+  },
+  "result": {
+    "id": "starforge:star_forge_mk2",
+    "count": 1
+  }
+}

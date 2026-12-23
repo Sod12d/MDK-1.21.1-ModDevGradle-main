@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["DCD", "CEC", "DCD"],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:chest" },
+    "E": { "item": "minecraft:ender_chest" }
+  },
+  "result": { "id": "starforge:capacity_upgrade", "count": 1 }
+}

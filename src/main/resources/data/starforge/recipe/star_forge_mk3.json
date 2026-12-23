@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CBC",
+    "NFN",
+    "CBC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:netherite_block"
+    },
+    "B": {
+      "item": "minecraft:beacon"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "starforge:star_forge_mk2"
+    }
+  },
+  "result": {
+    "id": "starforge:star_forge_mk3",
+    "count": 1
+  }
+}

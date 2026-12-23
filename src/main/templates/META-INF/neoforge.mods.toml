@@ -1,0 +1,33 @@
+# Star Forge - mod metadata. Values in curly braces come from gradle.properties.
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Soda"
+description='''
+Mass-produce any item with power. Set recipes with ghost slots, boost it with upgrades.
+'''
+
+# Optional extras (remove the # to use them):
+#logoFile="logo.png"
+#displayURL="https://example.com"
+#issueTrackerURL="https://example.com/issues"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    # Lowered so the mod loads on any NeoForge 21.1.x, including the one ATM10 uses.
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

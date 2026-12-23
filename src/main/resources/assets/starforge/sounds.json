@@ -1,0 +1,279 @@
+{
+  "forge_hum": {
+    "sounds": [
+      {
+        "name": "starforge:forge_hum",
+        "attenuation_distance": 48,
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "subtitles.starforge.forge_hum"
+  },
+  "forge_hum_far": {
+    "sounds": [
+      {
+        "name": "starforge:forge_hum_far",
+        "attenuation_distance": 160,
+        "volume": 0.9
+      }
+    ]
+  },
+  "forge_produce": {
+    "sounds": [
+      {
+        "name": "starforge:forge_produce",
+        "attenuation_distance": 24,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.forge_produce"
+  },
+  "forge_start": {
+    "sounds": [
+      {
+        "name": "starforge:forge_start",
+        "attenuation_distance": 56,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.forge_start"
+  },
+  "forge_stop": {
+    "sounds": [
+      {
+        "name": "starforge:forge_stop",
+        "attenuation_distance": 56,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.forge_stop"
+  },
+  "rift_charge": {
+    "sounds": [
+      {
+        "name": "starforge:rift_charge",
+        "attenuation_distance": 90,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_charge"
+  },
+  "rift_launch": {
+    "sounds": [
+      {
+        "name": "starforge:rift_launch",
+        "attenuation_distance": 120,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_launch"
+  },
+  "rift_hit": {
+    "sounds": [
+      {
+        "name": "starforge:rift_hit",
+        "attenuation_distance": 110,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_hit"
+  },
+  "rift_boom": {
+    "sounds": [
+      {
+        "name": "starforge:rift_boom",
+        "attenuation_distance": 110,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_boom"
+  },
+  "rift_boom_far": {
+    "sounds": [
+      {
+        "name": "starforge:rift_boom_far",
+        "attenuation_distance": 520,
+        "volume": 1.0
+      }
+    ]
+  },
+  "rift_tear": {
+    "sounds": [
+      {
+        "name": "starforge:rift_tear",
+        "attenuation_distance": 400,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_tear"
+  },
+  "rift_ambient": {
+    "sounds": [
+      {
+        "name": "starforge:rift_ambient",
+        "attenuation_distance": 128,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_ambient"
+  },
+  "rift_ambient_far": {
+    "sounds": [
+      {
+        "name": "starforge:rift_ambient_far",
+        "attenuation_distance": 520,
+        "volume": 1.0
+      }
+    ]
+  },
+  "tendril_ambient": {
+    "sounds": [
+      {
+        "name": "starforge:tendril_ambient",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.tendril_ambient"
+  },
+  "tendril_attack": {
+    "sounds": [
+      {
+        "name": "starforge:tendril_attack",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.tendril_attack"
+  },
+  "tendril_hurt": {
+    "sounds": [
+      {
+        "name": "starforge:tendril_hurt",
+        "attenuation_distance": 48,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.tendril_hurt"
+  },
+  "tendril_death": {
+    "sounds": [
+      {
+        "name": "starforge:tendril_death",
+        "attenuation_distance": 80,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.tendril_death"
+  },
+  "rift_release": {
+    "sounds": [
+      {
+        "name": "starforge:rift_release",
+        "attenuation_distance": 120,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_release"
+  },
+  "rift_wave": {
+    "sounds": [
+      {
+        "name": "starforge:rift_wave",
+        "attenuation_distance": 300,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_wave"
+  },
+  "rift_collapse": {
+    "sounds": [
+      {
+        "name": "starforge:rift_collapse",
+        "attenuation_distance": 140,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_collapse"
+  },
+  "rift_heart": {
+    "sounds": [
+      {
+        "name": "starforge:rift_heart",
+        "attenuation_distance": 180,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_heart"
+  },
+  "rift_eye": {
+    "sounds": [
+      {
+        "name": "starforge:rift_eye",
+        "attenuation_distance": 220,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_eye"
+  },
+  "rift_whispers": {
+    "sounds": [
+      {
+        "name": "starforge:rift_whispers",
+        "attenuation_distance": 120,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_whispers"
+  },
+  "rift_thunder": {
+    "sounds": [
+      {
+        "name": "starforge:rift_thunder",
+        "attenuation_distance": 220,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_thunder"
+  },
+  "rift_bolt_charge": {
+    "sounds": [
+      {
+        "name": "starforge:rift_bolt_charge",
+        "attenuation_distance": 90,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_bolt_charge"
+  },
+  "rift_awaken": {
+    "sounds": [
+      {
+        "name": "starforge:rift_awaken",
+        "attenuation_distance": 400,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_awaken"
+  },
+  "rift_meteor_fall": {
+    "sounds": [
+      {
+        "name": "starforge:rift_meteor_fall",
+        "attenuation_distance": 200,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_meteor_fall"
+  },
+  "rift_seal": {
+    "sounds": [
+      {
+        "name": "starforge:rift_seal",
+        "attenuation_distance": 80,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.starforge.rift_seal"
+  }
+}
